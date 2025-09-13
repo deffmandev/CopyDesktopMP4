@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "dgSpecHash": "eZFLQjDYQK8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\df38\\source\\repos\\vvb\\vvb\\vvb.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\df38\\.nuget\\packages\\mediafoundation.net\\2.0.0.14\\mediafoundation.net.2.0.0.14.nupkg.sha512",
+    "C:\\Users\\df38\\.nuget\\packages\\microsoft.netcore.platforms\\3.1.0\\microsoft.netcore.platforms.3.1.0.nupkg.sha512",
+    "C:\\Users\\df38\\.nuget\\packages\\microsoft.win32.registry\\4.7.0\\microsoft.win32.registry.4.7.0.nupkg.sha512",
+    "C:\\Users\\df38\\.nuget\\packages\\naudio\\2.1.0\\naudio.2.1.0.nupkg.sha512",
+    "C:\\Users\\df38\\.nuget\\packages\\naudio.asio\\2.1.0\\naudio.asio.2.1.0.nupkg.sha512",
+    "C:\\Users\\df38\\.nuget\\packages\\naudio.core\\2.1.0\\naudio.core.2.1.0.nupkg.sha512",
+    "C:\\Users\\df38\\.nuget\\packages\\naudio.midi\\2.1.0\\naudio.midi.2.1.0.nupkg.sha512",
+    "C:\\Users\\df38\\.nuget\\packages\\naudio.wasapi\\2.1.0\\naudio.wasapi.2.1.0.nupkg.sha512",
+    "C:\\Users\\df38\\.nuget\\packages\\naudio.winforms\\2.1.0\\naudio.winforms.2.1.0.nupkg.sha512",
+    "C:\\Users\\df38\\.nuget\\packages\\naudio.winmm\\2.1.0\\naudio.winmm.2.1.0.nupkg.sha512",
+    "C:\\Users\\df38\\.nuget\\packages\\system.codedom\\7.0.0\\system.codedom.7.0.0.nupkg.sha512",
+    "C:\\Users\\df38\\.nuget\\packages\\system.management\\7.0.0\\system.management.7.0.0.nupkg.sha512",
+    "C:\\Users\\df38\\.nuget\\packages\\system.security.accesscontrol\\4.7.0\\system.security.accesscontrol.4.7.0.nupkg.sha512",
+    "C:\\Users\\df38\\.nuget\\packages\\system.security.principal.windows\\4.7.0\\system.security.principal.windows.4.7.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "vvb dépend de MediaFoundation.Net (>= 1.0.0) mais MediaFoundation.Net 1.0.0 est introuvable. MediaFoundation.Net 2.0.0.14 a été résolu à la place.",
+      "projectPath": "C:\\Users\\df38\\source\\repos\\vvb\\vvb\\vvb.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\df38\\source\\repos\\vvb\\vvb\\vvb.csproj",
+      "libraryId": "MediaFoundation.Net",
+      "targetGraphs": [
+        "net6.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Le package 'MediaFoundation.Net 2.0.0.14' a été restauré en utilisant '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' au lieu du framework cible du projet 'net6.0-windows7.0'. Ce package n'est peut-être pas totalement compatible avec votre projet.",
+      "projectPath": "C:\\Users\\df38\\source\\repos\\vvb\\vvb\\vvb.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\df38\\source\\repos\\vvb\\vvb\\vvb.csproj",
+      "libraryId": "MediaFoundation.Net",
+      "targetGraphs": [
+        "net6.0-windows7.0"
+      ]
+    }
+  ]
+}
